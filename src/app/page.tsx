@@ -3,7 +3,7 @@ import { FaGithub } from "react-icons/fa6";
 import { FaLinkedin } from "react-icons/fa6";
 import { MdEmail } from "react-icons/md";
 
-
+{/* testing git branch workflow */}
 export default function Home() {
   return (
     <main className="flex flex-col md:flex-row items-center justify-center min-h-screen px-6 md:px-20 gap-12 bg-gradient-to-r from-gray-900 via-gray-800 to-gray-900 text-white overflow-hidden">
