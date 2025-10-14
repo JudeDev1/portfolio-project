@@ -17,6 +17,7 @@ export default function Home() {
         <p className="text-xl text-gray-200">
           Frontend Developer building modern, fast web apps with Next.js.
         </p>
+        <p>My layout updated successfully!</p>
         <a
           href="/projects"
           className="px-6 py-3 bg-blue-500 text-white rounded-lg hover:bg-blue-600 hover:scale-105 transform transition"
