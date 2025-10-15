@@ -13,7 +13,7 @@ export default function Navbar() {
                 <div className="text-2xl font-bold text-blue-400">
                     <Link href="#">JDev</Link>
                 </div>
-                {/* Desktop Menu */}
+                {/* My Desktop Menu */}
                 <ul className="hidden md:flex space-x-6">
                     <li>
                         <Link href="/" className="hover:text-blue-400 transition">Home</Link>
@@ -54,13 +54,4 @@ export default function Navbar() {
     )
 }
 
-/*
-<nav>
-    <div className="container">
-        <div className="brand">Brand</div>
-        <div className="desktop-menu">...</div>
-        <div className="mobile-menu">=</div>
-    </div>
-    <div className="mobile-menu">...</div>
-</nav>
-*/
+{/* End of Navbar */}
