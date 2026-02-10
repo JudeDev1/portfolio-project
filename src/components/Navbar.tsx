@@ -33,7 +33,7 @@ export default function Navbar() {
                 <button className="md:hidden text-white focus:outline-none" onClick={() => setIsOpen(!isOpen)}>
                     {isOpen ? <X size={24} /> : <Menu size={24} />}
                 </button>
-
+ 
                 {/* This Is My Mobile Drop Down Menu */}
                 {isOpen && 
                     <ul className="md:hidden bg-gray-600 text-white flex flex-col space-y-4 px-6 py-4">
